@@ -13,3 +13,9 @@ Currently the committee is:
 * Naoise Collins
 * Siobhan Schnittger
 * Vicky Twomey-Lee (Director)
+
+More info:
+
+* URL: https://gamecraftit
+* Twitter: https://twitter.com/globalgamecraft
+* Email: info@gamecraft.it
