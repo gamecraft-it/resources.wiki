@@ -21,5 +21,5 @@ More info:
 * Email: info@gamecraft.it
 
 ---
-# Other Pages
+## Other Pages
 * [Fundraising](Fundraising)
